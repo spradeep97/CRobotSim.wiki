@@ -6,9 +6,9 @@ There are two main categories of structs:
 2. Geometry & Physics related structs
 
 ## Graphics related structs
-1. [Bitmap File Header](https://docs.microsoft.com/en-us/windows/win32/api/wingdi/ns-wingdi-tagbitmapfileheader) <br>
+1. [Bitmap File Header](https://docs.microsoft.com/en-us/windows/win32/api/wingdi/ns-wingdi-bitmapfileheader) <br>
 
-1. [Bitmap Info Header](https://docs.microsoft.com/en-us/windows/win32/api/wingdi/ns-wingdi-tagbitmapinfoheader) <br>
+1. [Bitmap Info Header](https://docs.microsoft.com/en-us/windows/win32/api/wingdi/ns-wingdi-bitmapinfo) <br>
 
 1. colour_bgr
    * uint8 blue
